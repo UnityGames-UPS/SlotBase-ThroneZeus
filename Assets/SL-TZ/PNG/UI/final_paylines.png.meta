@@ -1,0 +1,1443 @@
+fileFormatVersion: 2
+guid: 13cd529aeeb00914c83724d6b9aa04ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8167924120156525003
+    second: final_paylines_0
+  - first:
+      213: 2705420763522758533
+    second: final_paylines_1
+  - first:
+      213: 1162173289213565113
+    second: final_paylines_2
+  - first:
+      213: -3830203988639386148
+    second: final_paylines_3
+  - first:
+      213: 4312755684101644339
+    second: final_paylines_4
+  - first:
+      213: 933840539922666724
+    second: final_paylines_5
+  - first:
+      213: -2674918275058802537
+    second: final_paylines_6
+  - first:
+      213: -5341890287051075750
+    second: final_paylines_7
+  - first:
+      213: -4351906787575365245
+    second: final_paylines_8
+  - first:
+      213: -8351485905193458222
+    second: final_paylines_9
+  - first:
+      213: 3502146879819300567
+    second: final_paylines_10
+  - first:
+      213: 8467498699031908021
+    second: final_paylines_11
+  - first:
+      213: 8585698168167268998
+    second: final_paylines_12
+  - first:
+      213: -2524671945815015163
+    second: final_paylines_13
+  - first:
+      213: 3354080380566980722
+    second: final_paylines_14
+  - first:
+      213: -8137195002646272983
+    second: final_paylines_15
+  - first:
+      213: -8503116016621725099
+    second: final_paylines_16
+  - first:
+      213: 6924223634736650218
+    second: final_paylines_17
+  - first:
+      213: -5958447686804027455
+    second: final_paylines_18
+  - first:
+      213: -2868089288983168101
+    second: final_paylines_19
+  - first:
+      213: 4744377703626545736
+    second: final_paylines_20
+  - first:
+      213: 6880118145450017181
+    second: final_paylines_21
+  - first:
+      213: -5363482649585625116
+    second: final_paylines_22
+  - first:
+      213: 727693830268523327
+    second: final_paylines_23
+  - first:
+      213: -4021705998187699838
+    second: final_paylines_24
+  - first:
+      213: -3102712279250956411
+    second: final_paylines_25
+  - first:
+      213: 1608043809615604670
+    second: final_paylines_26
+  - first:
+      213: -3568424558978885197
+    second: final_paylines_27
+  - first:
+      213: 8219010183000957668
+    second: final_paylines_28
+  - first:
+      213: -5194268839300566520
+    second: final_paylines_29
+  - first:
+      213: -7530493412034260782
+    second: final_paylines_30
+  - first:
+      213: 7013446687755274722
+    second: final_paylines_31
+  - first:
+      213: 1224041092291692843
+    second: final_paylines_32
+  - first:
+      213: 903358480291540021
+    second: final_paylines_33
+  - first:
+      213: 3425867523895963263
+    second: final_paylines_34
+  - first:
+      213: -7663098060219974332
+    second: final_paylines_35
+  - first:
+      213: 5919350496981910387
+    second: final_paylines_36
+  - first:
+      213: -813426649556356855
+    second: final_paylines_37
+  - first:
+      213: 6777973734640330639
+    second: final_paylines_38
+  - first:
+      213: -3721686381774811887
+    second: final_paylines_39
+  - first:
+      213: 196511586138107716
+    second: final_paylines_40
+  - first:
+      213: 2586444555319947908
+    second: final_paylines_41
+  - first:
+      213: -578107092164841873
+    second: final_paylines_42
+  - first:
+      213: -1382785768210265086
+    second: final_paylines_43
+  - first:
+      213: -5724386695406495936
+    second: final_paylines_44
+  - first:
+      213: 1731436968024573335
+    second: final_paylines_45
+  - first:
+      213: -7153316725934821591
+    second: final_paylines_46
+  - first:
+      213: 6717085815640351237
+    second: final_paylines_47
+  - first:
+      213: -1937571289120272295
+    second: final_paylines_48
+  - first:
+      213: 3452541063593864421
+    second: final_paylines_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: final_paylines_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1775
+        width: 184
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ea9b9c944b5ae80800000000000000
+      internalID: -8167924120156525003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_1
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1777
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5877db9b9d59b8520800000000000000
+      internalID: 2705420763522758533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_2
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1777
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b89507f27ed02010800000000000000
+      internalID: 1162173289213565113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_3
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 1776
+        width: 184
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd57ddff3c168dac0800000000000000
+      internalID: -3830203988639386148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_4
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1778
+        width: 183
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330ece9d17cf9db30800000000000000
+      internalID: 4312755684101644339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_5
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1576
+        width: 182
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e413faf50ba5fc00800000000000000
+      internalID: 933840539922666724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_6
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1576
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7906beb4008c0ead0800000000000000
+      internalID: -2674918275058802537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_7
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1578
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f0633261bcdd5b0800000000000000
+      internalID: -5341890287051075750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_8
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1579
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38185f685dbea93c0800000000000000
+      internalID: -4351906787575365245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_9
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1579
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5234a31df891c80800000000000000
+      internalID: -8351485905193458222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_10
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1386
+        width: 184
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de3fd238002a9030800000000000000
+      internalID: 3502146879819300567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_11
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1387
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be01eb3439928570800000000000000
+      internalID: 8467498699031908021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_12
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 1388
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6820556bef6862770800000000000000
+      internalID: 8585698168167268998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_13
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1389
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5014d47dd3096fcd0800000000000000
+      internalID: -2524671945815015163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_14
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1389
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2784dcfd5561c8e20800000000000000
+      internalID: 3354080380566980722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1232
+        width: 184
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9246f2ff140e21f80800000000000000
+      internalID: -8137195002646272983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_16
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1234
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ad359c80ddef980800000000000000
+      internalID: -8503116016621725099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_17
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1234
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae797dda5b8c71060800000000000000
+      internalID: 6924223634736650218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_18
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 1233
+        width: 184
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c74c47e5675f4da0800000000000000
+      internalID: -5958447686804027455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_19
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 1235
+        width: 183
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b3e0accff7238d0800000000000000
+      internalID: -2868089288983168101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_20
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1033
+        width: 182
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a91f8726a67d140800000000000000
+      internalID: 4744377703626545736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_21
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1033
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91844830071b7f50800000000000000
+      internalID: 6880118145450017181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_22
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1035
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e75a7872f41195b0800000000000000
+      internalID: -5363482649585625116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_23
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1036
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f331662eea9491a00800000000000000
+      internalID: 727693830268523327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_24
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1036
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281e6fad3b70038c0800000000000000
+      internalID: -4021705998187699838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_25
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 843
+        width: 184
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58f0103fe93f0f4d0800000000000000
+      internalID: -3102712279250956411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_26
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 844
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb6767335be05610800000000000000
+      internalID: 1608043809615604670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_27
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 845
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9984a15c86a7ec0800000000000000
+      internalID: -3568424558978885197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_28
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 846
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2271b173acf0270800000000000000
+      internalID: 8219010183000957668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_29
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 846
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802fb95d2004ae7b0800000000000000
+      internalID: -5194268839300566520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_30
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 672
+        width: 183
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d05748d3205e7790800000000000000
+      internalID: -7530493412034260782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_31
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 673
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e90bca8a94c45160800000000000000
+      internalID: 7013446687755274722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_32
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 674
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29078063eaacf010800000000000000
+      internalID: 1224041092291692843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_33
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 675
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c2d9a60cf598c00800000000000000
+      internalID: 903358480291540021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_34
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 675
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ead59ac502b8f20800000000000000
+      internalID: 3425867523895963263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_35
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 515
+        width: 184
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d7a914ae437a590800000000000000
+      internalID: -7663098060219974332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_36
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 517
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37383a93ae1c52250800000000000000
+      internalID: 5919350496981910387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_37
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 517
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9017b5e95c026b4f0800000000000000
+      internalID: -813426649556356855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_38
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 516
+        width: 184
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f872a2e4333301e50800000000000000
+      internalID: 6777973734640330639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_39
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 518
+        width: 183
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d47e044f9e95cc0800000000000000
+      internalID: -3721686381774811887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_40
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 316
+        width: 182
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fa2061f362ab200800000000000000
+      internalID: 196511586138107716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_41
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 316
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482b6179e95e4e320800000000000000
+      internalID: 2586444555319947908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_42
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 318
+        width: 183
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e6161a9a62af7f0800000000000000
+      internalID: -578107092164841873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_43
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 319
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c8c5d8bab5fcce0800000000000000
+      internalID: -1382785768210265086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_44
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 319
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047d25f21a4ee80b0800000000000000
+      internalID: -5724386695406495936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_45
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 126
+        width: 184
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7958516bfbc470810800000000000000
+      internalID: 1731436968024573335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_46
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 127
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f6bc076505abc90800000000000000
+      internalID: -7153316725934821591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_47
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 128
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502ee0fe5f1e73d50800000000000000
+      internalID: 6717085815640351237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_48
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 129
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9509df0ad2d5c15e0800000000000000
+      internalID: -1937571289120272295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: final_paylines_49
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 129
+        width: 183
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec26f31ec3e9ef20800000000000000
+      internalID: 3452541063593864421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      final_paylines_0: -8167924120156525003
+      final_paylines_1: 2705420763522758533
+      final_paylines_10: 3502146879819300567
+      final_paylines_11: 8467498699031908021
+      final_paylines_12: 8585698168167268998
+      final_paylines_13: -2524671945815015163
+      final_paylines_14: 3354080380566980722
+      final_paylines_15: -8137195002646272983
+      final_paylines_16: -8503116016621725099
+      final_paylines_17: 6924223634736650218
+      final_paylines_18: -5958447686804027455
+      final_paylines_19: -2868089288983168101
+      final_paylines_2: 1162173289213565113
+      final_paylines_20: 4744377703626545736
+      final_paylines_21: 6880118145450017181
+      final_paylines_22: -5363482649585625116
+      final_paylines_23: 727693830268523327
+      final_paylines_24: -4021705998187699838
+      final_paylines_25: -3102712279250956411
+      final_paylines_26: 1608043809615604670
+      final_paylines_27: -3568424558978885197
+      final_paylines_28: 8219010183000957668
+      final_paylines_29: -5194268839300566520
+      final_paylines_3: -3830203988639386148
+      final_paylines_30: -7530493412034260782
+      final_paylines_31: 7013446687755274722
+      final_paylines_32: 1224041092291692843
+      final_paylines_33: 903358480291540021
+      final_paylines_34: 3425867523895963263
+      final_paylines_35: -7663098060219974332
+      final_paylines_36: 5919350496981910387
+      final_paylines_37: -813426649556356855
+      final_paylines_38: 6777973734640330639
+      final_paylines_39: -3721686381774811887
+      final_paylines_4: 4312755684101644339
+      final_paylines_40: 196511586138107716
+      final_paylines_41: 2586444555319947908
+      final_paylines_42: -578107092164841873
+      final_paylines_43: -1382785768210265086
+      final_paylines_44: -5724386695406495936
+      final_paylines_45: 1731436968024573335
+      final_paylines_46: -7153316725934821591
+      final_paylines_47: 6717085815640351237
+      final_paylines_48: -1937571289120272295
+      final_paylines_49: 3452541063593864421
+      final_paylines_5: 933840539922666724
+      final_paylines_6: -2674918275058802537
+      final_paylines_7: -5341890287051075750
+      final_paylines_8: -4351906787575365245
+      final_paylines_9: -8351485905193458222
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
