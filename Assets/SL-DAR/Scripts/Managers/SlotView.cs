@@ -946,6 +946,17 @@ public class SlotView : MonoBehaviour
         if (paylineObjects != null && lineIndex >= 0 && lineIndex < paylineObjects.Length && paylineObjects[lineIndex] != null)
             paylineObjects[lineIndex].SetActive(true);
 
+        // Throne Zeus: this line's winning cells swap the flame for a LineBox in the line's colour (scatter, lineId -1, keeps the flame)
+        if (lineIndex >= 0 && line.positions != null)
+        {
+            Color lineColor = GetLineColor(lineIndex);
+            int reelCount = (gameManager != null && gameManager.gameConfig != null) ? gameManager.gameConfig.reelCount : 5;
+            foreach (int pos in line.positions)
+            {
+                SetWinCellBorder(WinBox(winAnimationColumns, pos % reelCount, pos / reelCount), true, lineColor);
+            }
+        }
+
         TMPro.TMP_Text text = phase1TotalWinText;
         var paylines = (gameManager != null && gameManager.gameConfig != null) ? gameManager.gameConfig.paylines : null;
         if (lineIndex >= 0 && paylines != null && lineIndex < paylines.Count && paylines[lineIndex] != null && paylines[lineIndex].Count > 2)
@@ -981,6 +992,33 @@ public class SlotView : MonoBehaviour
         t.transform.DOKill();
         t.transform.localScale = Vector3.one;
         t.gameObject.SetActive(false);
+    }
+
+    // Throne Zeus: lineMode false = flame border on, LineBox off. lineMode true = flame off, LineBox on in the line's colour.
+    private void SetWinCellBorder(GameObject animGO, bool lineMode, Color lineColor)
+    {
+        if (animGO == null) return;
+        Transform flame = animGO.transform.Find("FlameBorder");
+        Transform box = animGO.transform.Find("LineBox");
+        if (flame != null) flame.gameObject.SetActive(!lineMode);
+        if (box != null)
+        {
+            box.gameObject.SetActive(lineMode);
+            if (lineMode)
+            {
+                Graphic g = box.GetComponent<Graphic>();
+                if (g != null) g.color = lineColor;
+            }
+        }
+    }
+
+    // Throne Zeus: the line's colour is the colour of its first drawn segment (Segment_0).
+    private Color GetLineColor(int lineIndex)
+    {
+        if (paylineObjects == null || lineIndex < 0 || lineIndex >= paylineObjects.Length || paylineObjects[lineIndex] == null) return Color.white;
+        Transform seg = paylineObjects[lineIndex].transform.Find("Segment_0");
+        Graphic g = seg != null ? seg.GetComponent<Graphic>() : null;
+        return g != null ? g.color : Color.white;
     }
 
     private void ApplyWinBoxScale(GameObject animGO, Image symbolImage)
@@ -1078,6 +1116,7 @@ public class SlotView : MonoBehaviour
 
             var animGO = WinBox(winAnimationColumns, col, row);
             if (animGO == null) continue;
+            SetWinCellBorder(animGO, false, Color.white);
 
             ImageAnimation imageAnim = animGO.GetComponentInChildren<ImageAnimation>(true);
             if (imageAnim == null) continue;
@@ -1201,6 +1240,7 @@ public class SlotView : MonoBehaviour
 
             var animGO = WinBox(winAnimationColumns, col, row);
             if (animGO == null) continue;
+            SetWinCellBorder(animGO, false, Color.white);
 
             ImageAnimation imageAnim = animGO.GetComponentInChildren<ImageAnimation>(true);
             if (imageAnim == null) continue;
