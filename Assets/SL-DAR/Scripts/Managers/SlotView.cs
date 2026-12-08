@@ -88,6 +88,8 @@ public class SlotView : MonoBehaviour
     [Tooltip("Line1..Line15 under Winlines, in order (element 0 = Line1)")]
     [SerializeField] private GameObject[] paylineObjects = new GameObject[15];
     [SerializeField] private TMPro.TMP_Text winLineTextUp;
+    [SerializeField] private TMPro.TMP_Text winLineTextMidUp;
+    [SerializeField] private TMPro.TMP_Text winLineTextMidDown;
     [SerializeField] private TMPro.TMP_Text winLineTextDown;
     [SerializeField] private float phase1Duration = 1.5f;
     [SerializeField] private float lineCycleDuration = 1f;
@@ -963,7 +965,9 @@ public class SlotView : MonoBehaviour
         {
             int row = paylines[lineIndex][2];
             if (row == 0 && winLineTextUp != null) text = winLineTextUp;
-            else if (row == 2 && winLineTextDown != null) text = winLineTextDown;
+            else if (row == 1 && winLineTextMidUp != null) text = winLineTextMidUp;
+            else if (row == 2 && winLineTextMidDown != null) text = winLineTextMidDown;
+            else if (row == 3 && winLineTextDown != null) text = winLineTextDown;
         }
 
         if (text != null)
@@ -983,6 +987,8 @@ public class SlotView : MonoBehaviour
             }
         }
         HideCycleText(winLineTextUp);
+        HideCycleText(winLineTextMidUp);
+        HideCycleText(winLineTextMidDown);
         HideCycleText(winLineTextDown);
     }
 
