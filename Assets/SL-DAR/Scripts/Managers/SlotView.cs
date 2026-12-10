@@ -847,7 +847,8 @@ public class SlotView : MonoBehaviour
 
     #region Win Line Animation
 
-    internal void ShowWinLineAnimation(List<WinLine> winLines, System.Action onComplete)
+    // Throne Zeus: waitForCycle = true (Free Games trigger spin) plays the normal line cycle and calls onComplete only after the cycle has finished
+    internal void ShowWinLineAnimation(List<WinLine> winLines, System.Action onComplete, bool waitForCycle = false)
     {
         if (winLines == null || winLines.Count == 0)
         {
@@ -856,10 +857,10 @@ public class SlotView : MonoBehaviour
         }
 
         KillWinTweens();
-        winAnimationCoroutine = StartCoroutine(PlaySingleWinLineAnimation(winLines, onComplete));
+        winAnimationCoroutine = StartCoroutine(PlaySingleWinLineAnimation(winLines, onComplete, waitForCycle));
     }
 
-    private IEnumerator PlaySingleWinLineAnimation(List<WinLine> winLines, System.Action onComplete)
+    private IEnumerator PlaySingleWinLineAnimation(List<WinLine> winLines, System.Action onComplete, bool waitForCycle = false)
     {
         if (winLines == null || winLines.Count == 0)
         {
@@ -890,7 +891,7 @@ public class SlotView : MonoBehaviour
             yield break;
         }
 
-        bool inFreeGames = gameManager != null && gameManager.isInFreeSpins;
+        bool inFreeGames = gameManager != null && gameManager.isInFreeSpins && !waitForCycle;
         if (!inFreeGames) ShowPhase1TotalWin(totalWinAmount);
 
         AudioManager.Instance?.PlayWinLinePhase1Start();
@@ -908,8 +909,9 @@ public class SlotView : MonoBehaviour
         else
         {
             StartContinuousWinAnimation(flatPositions);
-            onComplete?.Invoke();
+            if (!waitForCycle) onComplete?.Invoke();
             yield return RunWinLineCycle(winLines, flatPositions, totalWinAmount);
+            if (waitForCycle) onComplete?.Invoke();
         }
     }
 
@@ -920,7 +922,7 @@ public class SlotView : MonoBehaviour
         List<WinLine> cycleLines = new List<WinLine>();
         foreach (var line in winLines)
         {
-            if (line != null && line.positions != null && line.positions.Count > 0)
+            if (line != null && line.lineId >= 0 && line.positions != null && line.positions.Count > 0)
                 cycleLines.Add(line);
         }
         if (cycleLines.Count == 0) yield break;

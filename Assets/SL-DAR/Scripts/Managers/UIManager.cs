@@ -253,7 +253,26 @@ public class UIManager : MonoBehaviour
     [SerializeField] private int fgEndDotSpriteIndex = 8;
     [SerializeField] private int fgEndCommaSpriteIndex = 11;
 
+    [Header("Free Games - Throne Zeus Effects")]
+    [Tooltip("Fireworks sprite sequence (ImageAnimation). Inactive by default.")]
+    [SerializeField] private ImageAnimation fgFireworksAnim;
+    [Tooltip("FREE SPIN text image, placed in the middle. Inactive by default.")]
+    [SerializeField] private RectTransform fgFreeSpinTextRect;
+    [Tooltip("End free spin sprite sequence (ImageAnimation). Inactive by default.")]
+    [SerializeField] private ImageAnimation fgEndAnim;
+    [SerializeField] private int fgFireworksLoops = 2;
+    [SerializeField] private float fgTextScaleUpDuration = 0.4f;
+    [SerializeField] private float fgTextHoldDuration = 1f;
+    [SerializeField] private float fgTextShrinkDuration = 0.5f;
+    [SerializeField] private float fgTextMoveUpDistance = 300f;
+    [SerializeField] private float fgEndCountDuration = 2f;
+    private Vector2 fgFreeSpinTextBasePos;
+    private bool fgFreeSpinTextBaseCached;
 
+    [Tooltip("End FREE SPIN image (pulses softly until TAKE). Set its Scale 1 = max size. Inactive by default.")]
+    [SerializeField] private RectTransform fgEndPulseRect;
+    [SerializeField] private float fgEndPulseMinScale = 0.85f;
+    [SerializeField] private float fgEndPulseDuration = 0.8f;
 
     private void Awake()
     {
@@ -882,28 +901,105 @@ public class UIManager : MonoBehaviour
         SetButtonActive(stopButton, stopButtonPortrait, false);
         SetButtonActive(autoSpinStopButton, autoSpinStopButtonPortrait, false);
 
-        if (freeGamesStartCountText) freeGamesStartCountText.text = FormatCountSprites(spinsAwarded);
         if (freeGamesHeaderCountText) freeGamesHeaderCountText.text = FormatCountSprites(spinsAwarded);
-
-        if (freeGamesStartPanel)
-        {
-            freeGamesStartPanel.SetActive(true);
-            freeGamesStartPanel.transform.DOKill();
-            freeGamesStartPanel.transform.localScale = Vector3.zero;
-            freeGamesStartPanel.transform.DOScale(1f, 0.3f).SetEase(Ease.OutBack);
-        }
 
         freeGamesFadeRoutine = StartCoroutine(FreeGamesIntroSequence());
     }
 
+    // Throne Zeus intro: fireworks + FREE SPIN text, then logo -> FREE N SPIN header (no fade), then START (auto-press after 5 s)
     private IEnumerator FreeGamesIntroSequence()
     {
-        yield return new WaitForSeconds(freeGamesIntroPanelDelay);
-        yield return FreeGamesFadeSwap(true, null);
+        yield return PlayFreeGamesFireworksAndText();
+        SetFreeGamesVisuals(true);
         SetButtonActive(freeGamesStartButton, freeGamesStartButtonPortrait, true);
         SetButtonInteractable(freeGamesStartButton, freeGamesStartButtonPortrait, true);
         freeGamesFadeRoutine = null;
         StartFreeGamesAutoPress(OnFreeGamesStartPressed);
+    }
+
+    // Throne Zeus: fireworks play fgFireworksLoops times while the FREE SPIN text scales up in the middle, holds,
+    // then shrinks while moving up. Used by the intro and by retriggers (GameManager waits on it).
+    internal IEnumerator PlayFreeGamesFireworksAndText()
+    {
+        bool fireworksDone = true;
+        if (fgFireworksAnim != null && fgFireworksAnim.textureArray != null && fgFireworksAnim.textureArray.Count > 0)
+        {
+            fireworksDone = false;
+            fgFireworksAnim.gameObject.SetActive(true);
+            fgFireworksAnim.doLoopAnimation = true;
+            fgFireworksAnim.onLoopComplete = (loop) =>
+            {
+                if (loop >= fgFireworksLoops) fireworksDone = true;
+            };
+            fgFireworksAnim.StartAnimation();
+        }
+
+        if (fgFreeSpinTextRect != null)
+        {
+            if (!fgFreeSpinTextBaseCached)
+            {
+                fgFreeSpinTextBasePos = fgFreeSpinTextRect.anchoredPosition;
+                fgFreeSpinTextBaseCached = true;
+            }
+            fgFreeSpinTextRect.DOKill();
+            fgFreeSpinTextRect.anchoredPosition = fgFreeSpinTextBasePos;
+            fgFreeSpinTextRect.localScale = Vector3.zero;
+            fgFreeSpinTextRect.gameObject.SetActive(true);
+
+            Sequence textSeq = DOTween.Sequence();
+            textSeq.Append(fgFreeSpinTextRect.DOScale(1f, fgTextScaleUpDuration).SetEase(Ease.OutBack));
+            textSeq.AppendInterval(fgTextHoldDuration);
+            textSeq.Append(fgFreeSpinTextRect.DOScale(0f, fgTextShrinkDuration).SetEase(Ease.InQuad));
+            textSeq.Join(fgFreeSpinTextRect.DOAnchorPosY(fgFreeSpinTextBasePos.y + fgTextMoveUpDistance, fgTextShrinkDuration).SetEase(Ease.InQuad));
+            textSeq.SetTarget(fgFreeSpinTextRect);
+            yield return textSeq.WaitForCompletion();
+
+            HideFreeSpinText();
+        }
+
+        float safety = 10f;
+        while (!fireworksDone && safety > 0f)
+        {
+            safety -= Time.deltaTime;
+            yield return null;
+        }
+        StopFireworks();
+    }
+
+    private void StopFireworks()
+    {
+        if (fgFireworksAnim == null) return;
+        fgFireworksAnim.onLoopComplete = null;
+        fgFireworksAnim.StopAnimation();
+        fgFireworksAnim.gameObject.SetActive(false);
+    }
+
+    private void HideFreeSpinText()
+    {
+        if (fgFreeSpinTextRect == null) return;
+        fgFreeSpinTextRect.DOKill();
+        if (fgFreeSpinTextBaseCached) fgFreeSpinTextRect.anchoredPosition = fgFreeSpinTextBasePos;
+        fgFreeSpinTextRect.localScale = Vector3.one;
+        fgFreeSpinTextRect.gameObject.SetActive(false);
+    }
+
+    // Throne Zeus: hides every Free Games effect (fireworks, FREE SPIN text, end animation, end total)
+    private void HideFreeGamesEffects()
+    {
+        StopFireworks();
+        HideFreeSpinText();
+        if (fgEndAnim != null)
+        {
+            fgEndAnim.StopAnimation();
+            fgEndAnim.gameObject.SetActive(false);
+        }
+        if (fgEndPulseRect != null)
+        {
+            fgEndPulseRect.DOKill();
+            fgEndPulseRect.localScale = Vector3.one;
+            fgEndPulseRect.gameObject.SetActive(false);
+        }
+        HideFreeGamesEndValue(freeGamesEndTotalWinText);
     }
 
     private void OnFreeGamesStartPressed()
@@ -954,51 +1050,60 @@ public class UIManager : MonoBehaviour
     {
         UpdateFreeGamesCounter(0);
         UpdateWinDisplay(totalWin);
-        freeGamesEndRoutine = StartCoroutine(FreeGamesEndSequence(gameWin, featureWin, totalWin));
+        freeGamesEndRoutine = StartCoroutine(FreeGamesEndSequence(totalWin));
     }
 
-    private IEnumerator FreeGamesEndSequence(double gameWin, double featureWin, double totalWin)
+    // Throne Zeus end: fireworks + end animation loop until TAKE, the total counts up from 0, then TAKE becomes active. No Big Win.
+    private IEnumerator FreeGamesEndSequence(double totalWin)
     {
-        HideFreeGamesEndValue(freeGamesEndGameWinText);
-        HideFreeGamesEndValue(freeGamesEndFeatureWinText);
-        HideFreeGamesEndValue(freeGamesEndTotalWinText);
-
-        // TAKE shown but disabled while the end panel is up
+        // TAKE shown but disabled while the total counts up
         SetButtonActive(spinButton, spinButtonPortrait, false);
         SetButtonActive(stopButton, stopButtonPortrait, false);
         SetButtonActive(freeGamesTakeButton, freeGamesTakeButtonPortrait, true);
         SetButtonInteractable(freeGamesTakeButton, freeGamesTakeButtonPortrait, false);
 
-        if (freeGamesEndPanel)
+        if (fgFireworksAnim != null)
         {
-            freeGamesEndPanel.SetActive(true);
-            freeGamesEndPanel.transform.DOKill();
-            freeGamesEndPanel.transform.localScale = Vector3.zero;
-            freeGamesEndPanel.transform.DOScale(1f, 0.3f).SetEase(Ease.OutBack);
+            fgFireworksAnim.onLoopComplete = null;
+            fgFireworksAnim.doLoopAnimation = true;
+            fgFireworksAnim.gameObject.SetActive(true);
+            fgFireworksAnim.StartAnimation();
+        }
+        if (fgEndAnim != null)
+        {
+            fgEndAnim.doLoopAnimation = true;
+            fgEndAnim.gameObject.SetActive(true);
+            fgEndAnim.StartAnimation();
         }
 
-        float panelShownAt = Time.time;
-
-        yield return new WaitForSeconds(freeGamesEndValueDelay);
-        ShowFreeGamesEndValue(freeGamesEndGameWinText, gameWin);
-        yield return new WaitForSeconds(freeGamesEndValueDelay);
-        ShowFreeGamesEndValue(freeGamesEndFeatureWinText, featureWin);
-        yield return new WaitForSeconds(freeGamesEndValueDelay);
-        ShowFreeGamesEndValue(freeGamesEndTotalWinText, totalWin);
-
-        float remaining = freeGamesEndPanelHoldDuration - (Time.time - panelShownAt);
-        if (remaining > 0f) yield return new WaitForSeconds(remaining);
-
-        // End panel goes away, TAKE becomes active, Big Win stays until TAKE
-        if (freeGamesEndPanel)
+                if (fgEndPulseRect != null)
         {
-            freeGamesEndPanel.transform.DOKill();
-            freeGamesEndPanel.transform.localScale = Vector3.one;
-            freeGamesEndPanel.SetActive(false);
+            fgEndPulseRect.DOKill();
+            fgEndPulseRect.localScale = Vector3.one;
+            fgEndPulseRect.gameObject.SetActive(true);
+            fgEndPulseRect.DOScale(fgEndPulseMinScale, fgEndPulseDuration).SetEase(Ease.InOutSine).SetLoops(-1, LoopType.Yoyo);
         }
+
+        TMP_Text t = freeGamesEndTotalWinText;
+        if (t != null)
+        {
+            t.transform.DOKill();
+            t.transform.localScale = Vector3.one;
+            t.text = FormatEndValueSprites("0.00");
+            t.gameObject.SetActive(true);
+
+            float elapsed = 0f;
+            while (elapsed < fgEndCountDuration)
+            {
+                elapsed += Time.deltaTime;
+                double value = totalWin * Mathf.Clamp01(elapsed / fgEndCountDuration);
+                t.text = FormatEndValueSprites(value.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture));
+                yield return null;
+            }
+            t.text = FormatEndValueSprites(totalWin.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture));
+        }
+
         SetButtonInteractable(freeGamesTakeButton, freeGamesTakeButtonPortrait, true);
-        ShowFreeGamesBigWinHold(totalWin);
-
         freeGamesEndRoutine = null;
     }
 
@@ -1123,6 +1228,7 @@ public class UIManager : MonoBehaviour
 
     private void SetFreeGamesVisuals(bool freeGames)
     {
+        if (!freeGames) HideFreeGamesEffects();
         if (gameLogoObject) gameLogoObject.SetActive(!freeGames);
         if (freeGamesHeaderObject) freeGamesHeaderObject.SetActive(freeGames);
         if (baseGameOnlyObjects != null)

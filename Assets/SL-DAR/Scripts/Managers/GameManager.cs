@@ -549,7 +549,7 @@ public class GameManager : MonoBehaviour
         if (result.winLines != null && result.winLines.Count > 0 && slotView != null)
         {
             animDone = false;
-            slotView.ShowWinLineAnimation(result.winLines, () => animDone = true);
+            slotView.ShowWinLineAnimation(result.winLines, () => animDone = true, isTrigger);
         }
         while (!animDone) yield return null;
 
@@ -566,19 +566,14 @@ public class GameManager : MonoBehaviour
 
         if (result.isRetriggered)
         {
-            int added = result.serverTotalSpins - freeGamesLastTotalSpins;
-            if (added <= 0) added = 1;
-            uiManager.ShowFreeGamesRetrigger(added);
+            // Throne Zeus: fireworks + FREE SPIN text first, then the counter goes up
+            yield return uiManager.PlayFreeGamesFireworksAndText();
             uiManager.UpdateFreeGamesCounter(result.serverSpinsRemaining);
-            yield return new WaitForSeconds(retriggerPanelDuration);
-            uiManager.HideFreeGamesRetrigger();
         }
         if (result.serverTotalSpins > 0) freeGamesLastTotalSpins = result.serverTotalSpins;
 
-        if (result.isRoundOver || result.serverSpinsRemaining <= 0 || result.totalBetAmount > 0)
+        if (result.isRoundOver || result.serverSpinsRemaining <= 0)
         {
-            if (result.totalBetAmount > 0)
-                Debug.LogWarning("[FG] Paid spin received during Free Games - ending the round.");
             freeGamesFeatureWin = result.serverTotalRoundWin;
             uiManager.ShowFreeGamesEnd(freeGamesTriggerWin, freeGamesFeatureWin, freeGamesTriggerWin + freeGamesFeatureWin);
             yield break;
