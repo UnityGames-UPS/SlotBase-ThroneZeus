@@ -85,7 +85,7 @@ public class SlotView : MonoBehaviour
     [SerializeField] private TMPro.TMP_Text phase1TotalWinText;
 
     [Header("Win Line Cycle")]
-    [Tooltip("Line1..Line15 under Winlines, in order (element 0 = Line1)")]
+    [Tooltip("Line1..Line50 under Winlines, in order (element 0 = Line1)")]
     [SerializeField] private GameObject[] paylineObjects = new GameObject[15];
     [SerializeField] private TMPro.TMP_Text winLineTextUp;
     [SerializeField] private TMPro.TMP_Text winLineTextMidUp;
@@ -101,7 +101,7 @@ public class SlotView : MonoBehaviour
     [SerializeField] private int winDotSpriteIndex = 4;
     [SerializeField] private int winCommaSpriteIndex = 12;
 
-    [Header("Win Animation Objects — Col 0..4  (each has 3 rows, contains ImageAnimation component)")]
+    [Header("Win Animation Objects — Col 0..4  (each has 4 rows, contains ImageAnimation component)")]
     [SerializeField] private GameObject winAnimationParent;
     [Tooltip("GameObject references for win animations. Each should have an ImageAnimation component attached.")]
     [SerializeField] private ColumnOverlays[] winAnimationColumns = new ColumnOverlays[5];
@@ -748,7 +748,7 @@ public class SlotView : MonoBehaviour
         if (currentDisplayMatrix != null && columnIndex < currentDisplayMatrix.Count)
         {
             bool hasWild = false;
-            int wildId = gameManager?.gameConfig != null ? gameManager.gameConfig.wildSymbolId : 10;
+            int wildId = gameManager?.gameConfig != null ? gameManager.gameConfig.wildSymbolId : 0;
             foreach (int sym in currentDisplayMatrix[columnIndex])
             {
                 if (sym == wildId) hasWild = true;
@@ -1658,6 +1658,6 @@ public class ReelImages
 [System.Serializable]
 public class ColumnOverlays
 {
-    [Tooltip("Row 0 = top, Row 1 = middle, Row 2 = bottom")]
+    [Tooltip("Row 0 = top, Row 1, Row 2, Row 3 = bottom")]
     public GameObject[] rows = new GameObject[2];
 }

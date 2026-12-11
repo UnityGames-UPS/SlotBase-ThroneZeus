@@ -1079,7 +1079,7 @@ public class UIManager : MonoBehaviour
             fgEndAnim.StartAnimation();
         }
 
-                if (fgEndPulseRect != null)
+        if (fgEndPulseRect != null)
         {
             fgEndPulseRect.DOKill();
             fgEndPulseRect.localScale = Vector3.one;

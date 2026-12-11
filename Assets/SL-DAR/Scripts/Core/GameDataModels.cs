@@ -656,7 +656,7 @@ internal static class InitDataConverter
                 combinedWinLines.Add(new WinLine
                 {
                     lineId = -1,
-                    symbolId = gameConfig != null ? gameConfig.scatterSymbolId : 12,
+                    symbolId = gameConfig != null ? gameConfig.scatterSymbolId : 1,
                     positions = scatterWinFlatPositions,
                     winAmount = scatterWinAmount
                 });

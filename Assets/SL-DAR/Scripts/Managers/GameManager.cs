@@ -583,7 +583,7 @@ public class GameManager : MonoBehaviour
         StartFreeSpin();
     }
 
-    // Called by UIManager after the START button + fade-in
+    // Called by UIManager when START is pressed (or auto-pressed)
     internal void BeginFreeSpins()
     {
         if (!isInFreeSpins || !waitingForFreeSpinStart) return;
