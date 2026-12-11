@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: f99fcf17fad753a439917f749708167d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9039631767412409061
+    second: paylines_throne_zeus2_0
+  - first:
+      213: 7778630343832402502
+    second: paylines_throne_zeus2_1
+  - first:
+      213: -4683040596526250218
+    second: paylines_throne_zeus2_2
+  - first:
+      213: -8766577628179233798
+    second: paylines_throne_zeus2_3
+  - first:
+      213: -4725936609716289115
+    second: paylines_throne_zeus2_4
+  - first:
+      213: -1141780904911227620
+    second: paylines_throne_zeus2_5
+  - first:
+      213: 2735411672099777493
+    second: paylines_throne_zeus2_6
+  - first:
+      213: 3961764107373973390
+    second: paylines_throne_zeus2_7
+  - first:
+      213: -3129177293709532814
+    second: paylines_throne_zeus2_8
+  - first:
+      213: -2632899866214635028
+    second: paylines_throne_zeus2_9
+  - first:
+      213: -6474009865999591644
+    second: paylines_throne_zeus2_10
+  - first:
+      213: 1290654316575050082
+    second: paylines_throne_zeus2_11
+  - first:
+      213: 1124908980854872944
+    second: paylines_throne_zeus2_12
+  - first:
+      213: 3505255172819699988
+    second: paylines_throne_zeus2_13
+  - first:
+      213: -9027818101230800385
+    second: paylines_throne_zeus2_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_0
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 786
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1dfb033dc6cc8280800000000000000
+      internalID: -9039631767412409061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_1
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 789
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a7433b51f33fb60800000000000000
+      internalID: 7778630343832402502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_2
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 789
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617c157a36f720fb0800000000000000
+      internalID: -4683040596526250218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_3
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 788
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af38d70381cd65680800000000000000
+      internalID: -8766577628179233798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_4
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 790
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1c8da41b91a6eb0800000000000000
+      internalID: -4725936609716289115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_5
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 432
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15317ff0549720f0800000000000000
+      internalID: -1141780904911227620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_6
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 432
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbe6f54c6226f520800000000000000
+      internalID: 2735411672099777493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_7
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 435
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f0bef17730bf630800000000000000
+      internalID: 3961764107373973390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_8
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 437
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271a93994dde294d0800000000000000
+      internalID: -3129177293709532814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_9
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 437
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce96a19758f067bd0800000000000000
+      internalID: -2632899866214635028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_10
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 92
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42758b0e352b726a0800000000000000
+      internalID: -6474009865999591644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_11
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 96
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269c743434359e110800000000000000
+      internalID: 1290654316575050082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_12
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 98
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b508012ca7c9f00800000000000000
+      internalID: 1124908980854872944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_13
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 100
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419c40f020b25a030800000000000000
+      internalID: 3505255172819699988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paylines_throne_zeus2_14
+      rect:
+        serializedVersion: 2
+        x: 1513
+        y: 100
+        width: 322
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1fb43b44fb6b280800000000000000
+      internalID: -9027818101230800385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      paylines_throne_zeus2_0: -9039631767412409061
+      paylines_throne_zeus2_1: 7778630343832402502
+      paylines_throne_zeus2_10: -6474009865999591644
+      paylines_throne_zeus2_11: 1290654316575050082
+      paylines_throne_zeus2_12: 1124908980854872944
+      paylines_throne_zeus2_13: 3505255172819699988
+      paylines_throne_zeus2_14: -9027818101230800385
+      paylines_throne_zeus2_2: -4683040596526250218
+      paylines_throne_zeus2_3: -8766577628179233798
+      paylines_throne_zeus2_4: -4725936609716289115
+      paylines_throne_zeus2_5: -1141780904911227620
+      paylines_throne_zeus2_6: 2735411672099777493
+      paylines_throne_zeus2_7: 3961764107373973390
+      paylines_throne_zeus2_8: -3129177293709532814
+      paylines_throne_zeus2_9: -2632899866214635028
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

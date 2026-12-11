@@ -754,6 +754,7 @@ public class SlotView : MonoBehaviour
                 if (sym == wildId) hasWild = true;
             }
             if (hasWild) AudioManager.Instance?.PlayReelStop();
+            if (currentDisplayMatrix[columnIndex].Contains(1)) AudioManager.Instance?.PlayScatterLand();
         }
 
         if (isQuickStop)
@@ -934,6 +935,7 @@ public class SlotView : MonoBehaviour
                 KillWinTweens(false);
                 StartContinuousWinAnimation(line.positions);
                 ShowWinLineCycleVisuals(line);
+                AudioManager.Instance?.PlayWinLineCycle();
                 yield return new WaitForSeconds(lineCycleDuration);
             }
         }

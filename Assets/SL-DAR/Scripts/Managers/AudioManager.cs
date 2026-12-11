@@ -42,6 +42,11 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip clipReelStop;
     [SerializeField] private AudioClip clipTurboButtonClick;
     [SerializeField] private AudioClip clipReelSpinLoop;
+    [SerializeField] private AudioClip clipWinLineCycle;
+    [SerializeField] private AudioClip clipFreeSpinScatterHit;
+    [SerializeField] private AudioClip clipTotalWinFreeSpin;
+    [SerializeField] private AudioClip clipScatterLand;
+    [SerializeField] private AudioClip clipFreeGamesBg;
 
     private bool _musicEnabled = true;
     private bool _sfxEnabled = true;
@@ -154,6 +159,18 @@ public class AudioManager : MonoBehaviour
         StopSource(bgMusicSource);
     }
 
+    // Throne Zeus: Free Games music replaces the base music on the same source. PlayBgMusic() switches back.
+    internal void PlayFreeGamesBgMusic()
+    {
+        if (bgMusicSource == null || clipFreeGamesBg == null) return;
+        if (bgMusicSource.isPlaying && bgMusicSource.clip == clipFreeGamesBg) return;
+
+        bgMusicSource.clip = clipFreeGamesBg;
+        bgMusicSource.loop = true;
+        bgMusicSource.volume = _musicEnabled ? _musicVolume : 0f;
+        bgMusicSource.Play();
+    }
+
     internal void PlayBetPlusMinus()
     {
         PlayUISound(clipBetPlusMinus);
@@ -232,6 +249,15 @@ public class AudioManager : MonoBehaviour
     {
         PlayUISound(clipWinLinePhase1Start);
     }
+
+    internal void PlayWinLineCycle()
+    {
+        PlayUISound(clipWinLineCycle);
+    }
+
+    internal void PlayFreeSpinScatterHit() => PlayUISound(clipFreeSpinScatterHit);
+    internal void PlayTotalWinFreeSpin() => PlayUISound(clipTotalWinFreeSpin);
+    internal void PlayScatterLand() => PlayUISound(clipScatterLand);
 
     internal void PlayReelStop()
     {

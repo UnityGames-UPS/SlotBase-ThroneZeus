@@ -113,7 +113,7 @@ public class SymbolInfoCard : MonoBehaviour
         }
 
         int wildId = (gameManager != null && gameManager.gameConfig != null) ? gameManager.gameConfig.wildSymbolId : 0;
-        int scatterId = (gameManager != null && gameManager.gameConfig != null) ? gameManager.gameConfig.scatterSymbolId : 12;
+        int scatterId = (gameManager != null && gameManager.gameConfig != null) ? gameManager.gameConfig.scatterSymbolId : 1;
         bool isWild = (symbolId == wildId);
         bool isScatter = (symbolId == scatterId);
 
@@ -145,12 +145,6 @@ public class SymbolInfoCard : MonoBehaviour
                 {
                     betFactor = gameManager.currentBetIndex + 1;
                 }
-
-                if (isScatter)
-                {
-                    double totalPay = gameManager.GetTotalPay();
-                    if (totalPay > 0) betFactor = totalPay;
-                }
             }
 
             if (symbolInfo != null && symbolInfo.multipliers != null && symbolInfo.multipliers.Count > 0)
@@ -160,7 +154,7 @@ public class SymbolInfoCard : MonoBehaviour
                 for (int m = 0; m < symbolInfo.multipliers.Count; m++)
                 {
                     double payout = symbolInfo.multipliers[m] * betFactor;
-                    int matchCount = 5 - m;
+                    int matchCount = isScatter ? 3 : 5 - m;
                     lines.Add($"<color=#FFC700>{matchCount}x</color>   {payout.ToString("0.###")}");
                 }
 

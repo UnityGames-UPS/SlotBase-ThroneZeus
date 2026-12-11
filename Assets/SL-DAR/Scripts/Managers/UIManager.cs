@@ -910,6 +910,7 @@ public class UIManager : MonoBehaviour
     private IEnumerator FreeGamesIntroSequence()
     {
         yield return PlayFreeGamesFireworksAndText();
+        AudioManager.Instance?.PlayFreeGamesBgMusic();
         SetFreeGamesVisuals(true);
         SetButtonActive(freeGamesStartButton, freeGamesStartButtonPortrait, true);
         SetButtonInteractable(freeGamesStartButton, freeGamesStartButtonPortrait, true);
@@ -921,6 +922,7 @@ public class UIManager : MonoBehaviour
     // then shrinks while moving up. Used by the intro and by retriggers (GameManager waits on it).
     internal IEnumerator PlayFreeGamesFireworksAndText()
     {
+        AudioManager.Instance?.PlayFreeSpinScatterHit();
         bool fireworksDone = true;
         if (fgFireworksAnim != null && fgFireworksAnim.textureArray != null && fgFireworksAnim.textureArray.Count > 0)
         {
@@ -1056,6 +1058,7 @@ public class UIManager : MonoBehaviour
     // Throne Zeus end: fireworks + end animation loop until TAKE, the total counts up from 0, then TAKE becomes active. No Big Win.
     private IEnumerator FreeGamesEndSequence(double totalWin)
     {
+        AudioManager.Instance?.PlayTotalWinFreeSpin();
         // TAKE shown but disabled while the total counts up
         SetButtonActive(spinButton, spinButtonPortrait, false);
         SetButtonActive(stopButton, stopButtonPortrait, false);
@@ -1158,7 +1161,11 @@ public class UIManager : MonoBehaviour
         if (freeGamesEndPanel) freeGamesEndPanel.SetActive(false);
         SetTMPText(balanceText, balanceTextPortrait, "BALANCE : " + FormatAmount(gameManager.playerData.balance));
         CloseFreeGamesBigWin();
-        freeGamesFadeRoutine = StartCoroutine(FreeGamesFadeSwap(false, () => gameManager.FinishFreeGames()));
+        freeGamesFadeRoutine = StartCoroutine(FreeGamesFadeSwap(false, () =>
+        {
+            AudioManager.Instance?.PlayBgMusic();
+            gameManager.FinishFreeGames();
+        }));
     }
 
     private void StartFreeGamesAutoPress(System.Action pressAction)
