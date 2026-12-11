@@ -266,6 +266,8 @@ public class UIManager : MonoBehaviour
     [SerializeField] private float fgTextShrinkDuration = 0.5f;
     [SerializeField] private float fgTextMoveUpDistance = 300f;
     [SerializeField] private float fgEndCountDuration = 2f;
+    [Tooltip("Seconds after the trigger fireworks start before START appears")]
+    [SerializeField] private float fgStartButtonDelay = 2f;
     private Vector2 fgFreeSpinTextBasePos;
     private bool fgFreeSpinTextBaseCached;
 
@@ -906,16 +908,62 @@ public class UIManager : MonoBehaviour
         freeGamesFadeRoutine = StartCoroutine(FreeGamesIntroSequence());
     }
 
-    // Throne Zeus intro: fireworks + FREE SPIN text, then logo -> FREE N SPIN header (no fade), then START (auto-press after 5 s)
+    // Throne Zeus intro: scatter hit sound once, fireworks loop + FREE SPIN text pops up and holds,
+    // START appears after fgStartButtonDelay. No auto-press: waits for the player.
     private IEnumerator FreeGamesIntroSequence()
     {
-        yield return PlayFreeGamesFireworksAndText();
-        AudioManager.Instance?.PlayFreeGamesBgMusic();
-        SetFreeGamesVisuals(true);
+        AudioManager.Instance?.PlayFreeSpinScatterHit();
+
+        if (fgFireworksAnim != null)
+        {
+            fgFireworksAnim.onLoopComplete = null;
+            fgFireworksAnim.doLoopAnimation = true;
+            fgFireworksAnim.gameObject.SetActive(true);
+            fgFireworksAnim.StartAnimation();
+        }
+
+        if (fgFreeSpinTextRect != null)
+        {
+            if (!fgFreeSpinTextBaseCached)
+            {
+                fgFreeSpinTextBasePos = fgFreeSpinTextRect.anchoredPosition;
+                fgFreeSpinTextBaseCached = true;
+            }
+            fgFreeSpinTextRect.DOKill();
+            fgFreeSpinTextRect.anchoredPosition = fgFreeSpinTextBasePos;
+            fgFreeSpinTextRect.localScale = Vector3.zero;
+            fgFreeSpinTextRect.gameObject.SetActive(true);
+            fgFreeSpinTextRect.DOScale(1f, fgTextScaleUpDuration).SetEase(Ease.OutBack);
+        }
+
+        yield return new WaitForSeconds(fgStartButtonDelay);
+
         SetButtonActive(freeGamesStartButton, freeGamesStartButtonPortrait, true);
         SetButtonInteractable(freeGamesStartButton, freeGamesStartButtonPortrait, true);
         freeGamesFadeRoutine = null;
-        StartFreeGamesAutoPress(OnFreeGamesStartPressed);
+    }
+
+    // Throne Zeus: after START — fireworks stop, logo -> FREE N SPIN header, Free Games music,
+    // FREE SPIN text shrinks while moving up, then the free spins begin.
+    private IEnumerator FreeGamesStartSequence()
+    {
+        StopFireworks();
+        SetFreeGamesVisuals(true);
+        AudioManager.Instance?.PlayFreeGamesBgMusic();
+
+        if (fgFreeSpinTextRect != null && fgFreeSpinTextRect.gameObject.activeSelf)
+        {
+            fgFreeSpinTextRect.DOKill();
+            Sequence shrinkSeq = DOTween.Sequence();
+            shrinkSeq.Append(fgFreeSpinTextRect.DOScale(0f, fgTextShrinkDuration).SetEase(Ease.InQuad));
+            shrinkSeq.Join(fgFreeSpinTextRect.DOAnchorPosY(fgFreeSpinTextBasePos.y + fgTextMoveUpDistance, fgTextShrinkDuration).SetEase(Ease.InQuad));
+            shrinkSeq.SetTarget(fgFreeSpinTextRect);
+            yield return shrinkSeq.WaitForCompletion();
+        }
+        HideFreeSpinText();
+
+        freeGamesFadeRoutine = null;
+        gameManager.BeginFreeSpins();
     }
 
     // Throne Zeus: fireworks play fgFireworksLoops times while the FREE SPIN text scales up in the middle, holds,
@@ -1012,7 +1060,7 @@ public class UIManager : MonoBehaviour
         SetButtonActive(freeGamesStartButton, freeGamesStartButtonPortrait, false);
         if (freeGamesStartPanel) freeGamesStartPanel.SetActive(false);
         SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
-        gameManager.BeginFreeSpins();
+        freeGamesFadeRoutine = StartCoroutine(FreeGamesStartSequence());
     }
 
     internal void UpdateFreeGamesCounter(int spinsRemaining)
@@ -1156,6 +1204,7 @@ public class UIManager : MonoBehaviour
     {
         if (!IsEitherButtonShown(freeGamesTakeButton, freeGamesTakeButtonPortrait)) return;
         StopFreeGamesAutoPress();
+        AudioManager.Instance?.StopWinSound();
         AudioManager.Instance?.PlayButton();
         SetButtonActive(freeGamesTakeButton, freeGamesTakeButtonPortrait, false);
         if (freeGamesEndPanel) freeGamesEndPanel.SetActive(false);

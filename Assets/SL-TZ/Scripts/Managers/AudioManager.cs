@@ -27,6 +27,8 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioSource uiSource;
     [SerializeField] private AudioSource reserveSource;
     [SerializeField] private AudioSource primaryButtonSource;
+    [Tooltip("Own source for the normal win + Free Games total win sounds, so they can be stopped (next spin / TAKE)")]
+    [SerializeField] private AudioSource winSource;
 
     [Header("Audio Clips")]
     [SerializeField] private AudioClip clipGameMainBg;
@@ -107,6 +109,7 @@ public class AudioManager : MonoBehaviour
         if (uiSource != null) uiSource.volume = v;
         if (reserveSource != null) reserveSource.volume = v;
         if (primaryButtonSource != null) primaryButtonSource.volume = v;
+        if (winSource != null) winSource.volume = v;
     }
 
     private void PlayUISound(AudioClip clip)
@@ -247,7 +250,28 @@ public class AudioManager : MonoBehaviour
 
     internal void PlayWinLinePhase1Start()
     {
-        PlayUISound(clipWinLinePhase1Start);
+        PlayWinSound(clipWinLinePhase1Start);
+    }
+
+    // Throne Zeus: plays on winSource so it can be stopped with StopWinSound(). Falls back to PlayUISound if winSource is not assigned.
+    private void PlayWinSound(AudioClip clip)
+    {
+        if (!_sfxEnabled || clip == null) return;
+        if (winSource == null)
+        {
+            PlayUISound(clip);
+            return;
+        }
+        winSource.Stop();
+        winSource.clip = clip;
+        winSource.loop = false;
+        winSource.volume = _sfxVolume;
+        winSource.Play();
+    }
+
+    internal void StopWinSound()
+    {
+        if (winSource != null) winSource.Stop();
     }
 
     internal void PlayWinLineCycle()
@@ -256,7 +280,7 @@ public class AudioManager : MonoBehaviour
     }
 
     internal void PlayFreeSpinScatterHit() => PlayUISound(clipFreeSpinScatterHit);
-    internal void PlayTotalWinFreeSpin() => PlayUISound(clipTotalWinFreeSpin);
+    internal void PlayTotalWinFreeSpin() => PlayWinSound(clipTotalWinFreeSpin);
     internal void PlayScatterLand() => PlayUISound(clipScatterLand);
 
     internal void PlayReelStop()

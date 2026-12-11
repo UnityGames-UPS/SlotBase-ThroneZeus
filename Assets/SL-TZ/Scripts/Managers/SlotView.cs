@@ -512,6 +512,7 @@ public class SlotView : MonoBehaviour
         }
 
         DisableAllOverlays();
+        AudioManager.Instance?.StopWinSound();
         AudioManager.Instance?.PlayReelSpinLoop();
 
         StartCylindricalEffectCoroutine();
